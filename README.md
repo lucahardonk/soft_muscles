@@ -93,16 +93,10 @@ In the **lift test**, a muscle scaled to my arm lifts a cordless power drill.
 ## 🎬 Videos
 
 **On YouTube**
-- [▶️ Demo](https://youtu.be/G58l4q06AY4)
-- [▶️ Short 1](https://youtube.com/shorts/hb1pzWS_5U0)
-- [▶️ Short 2](https://youtube.com/shorts/YmyjJfwd9jU)
-- [▶️ Video](https://youtu.be/NUJxTBiwRSQ)
-
-**In this repository** (GitHub doesn't play these inline: click to open or download)
-- [▶️ Ruben explains the project](media/ruben_explains.mp4)
-- [▶️ Lifting the drill, controlled with a joystick](media/drill_lift_joystick.mp4)
-- [▶️ Strength test](media/strength_test.mp4)
-- [▶️ Wrist test](media/wrist_test.mp4)
+- [▶️ Strength test](https://youtu.be/G58l4q06AY4)
+- [▶️  Wrist test](https://youtube.com/shorts/hb1pzWS_5U0)
+- [▶️ Ruben explains the project](https://youtube.com/shorts/YmyjJfwd9jU)
+- [▶️ Lifting the drill, controlled with a joystick](https://youtu.be/NUJxTBiwRSQ)
 
 <a id="authors"></a>
 ## 👤 Authors and Contributions
